@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Kamu Sayang ❤️</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #ffebee;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+            color: #d32f2f;
+        }
+        
+        .container {
+            max-width: 800px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #c62828;
+            margin-bottom: 20px;
+        }
+        
+        .video-container {
+            margin: 20px 0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        button {
+            background-color: #e53935;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: all 0.3s;
+        }
+        
+        button:hover {
+            background-color: #c62828;
+            transform: scale(1.05);
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .heart {
+            font-size: 24px;
+            margin: 10px;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Untuk Kamu Sayang ❤️</h1>
+        <p>Aku punya sesuatu yang spesial untukmu...</p>
+        <p>Klik tombol di bawah ini ya!</p>
+        
+        <button id="showVideo">Klik Aku Sayang!</button>
+        
+        <div id="videoContent" class="hidden">
+            <div class="video-container">
+                <video width="100%" controls autoplay loop>
+                    <source src="https://files.catbox.moe/4z179o.mp4" type="video/mp4">
+                    Browser kamu tidak mendukung video ini.
+                </video>
+            </div>
+            <div class="heart">❤️❤️❤️</div>
+            <p>Hahaha! Aku sayang kamu! 😘</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('showVideo').addEventListener('click', function() {
+            this.classList.add('hidden');
+            document.getElementById('videoContent').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
